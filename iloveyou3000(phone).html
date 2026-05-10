@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>STARK INDUSTRIES</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;900&family=Kalam:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body {
+background-color: white;
+color: black;
+font-family: 'Grandstander', cursive;
+text-align: center;
+padding: 20px; /* Reduced for mobile */
+margin: 0;
+overflow-x: hidden;
+-webkit-tap-highlight-color: transparent;
+}
+
+.marvel-intro {
+width: 100%;
+max-width: 400px;
+height: auto;
+}
+
+h1 {
+font-size: 3rem; /* Adjusted for smaller screens */
+color: #ED1D24;
+text-shadow: 3px 3px 0px black;
+margin: 10px 0;
+line-height: 1;
+font-weight: 900;
+}
+
+.divider {
+width: 100%;
+height: 3px;
+background: black;
+margin: 30px 0;
+}
+
+#scanner-overlay {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(255, 255, 255, 0.95);
+z-index: 999;
+}
+
+.scan-line {
+width: 100%;
+height: 8px;
+background: #ED1D24;
+box-shadow: 0 0 20px #ED1D24;
+position: absolute;
+animation: scan 1.2s linear infinite;
+}
+
+@keyframes scan {
+0% { top: 0; }
+100% { top: 100%; }
+}
+
+#mission-btn {
+background: black;
+color: white;
+font-family: 'Grandstander', cursive;
+font-size: 1.8rem;
+padding: 15px 40px;
+border: none;
+cursor: pointer;
+box-shadow: 6px 6px 0px #ED1D24;
+border-radius: 50px;
+transition: 0.1s;
+width: 90%; /* Better for thumb-clicking */
+}
+
+#secret-message {
+display: none;
+margin-top: 20px;
+padding: 20px;
+border: 4px solid black;
+border-radius: 20px;
+text-align: left;
+background: white;
+animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+0% { transform: scale(0.8); opacity: 0; }
+100% { transform: scale(1); opacity: 1; }
+}
+
+.quote {
+font-size: 1.8rem;
+color: black;
+margin-top: 20px;
+padding-top: 20px;
+border-top: 2px dashed black;
+font-weight: 900;
+}
+
+/* MOBILE OPTIMIZED HERO GRID */
+.hero-row {
+display: grid;
+grid-template-columns: repeat(2, 1fr); /* 2 per row on phone */
+gap: 15px;
+margin: 30px 0;
+}
+
+.hero-card img {
+width: 100%;
+height: auto;
+}
+
+.hero-label {
+display: inline-block;
+margin-top: 5px;
+font-family: 'Kalam', cursive;
+font-size: 1rem;
+background: #ffeb3b;
+padding: 2px 8px;
+}
+
+footer {
+margin-top: 60px;
+font-size: 0.7rem;
+opacity: 0.6;
+}
+</style>
+</head>
+<body>
+
+<div id="scanner-overlay">
+<div class="scan-line"></div>
+<h2 style="margin-top: 40vh; font-size: 2rem; color: #ED1D24; padding: 0 20px;">IDENTIFYING HIGH COMMANDER...</h2>
+</div>
+
+<div style="max-width: 500px; margin: 0 auto;">
+
+<img src="https://i.makeagif.com/media/5-19-2022/pjZl_P.gif" class="marvel-intro">
+
+<h1>MAMMA: <br>MOTHER'S DAY 2026</h1>
+
+<div class="divider"></div>
+
+<p style="font-size: 1.2rem;">MISSION BRIEFING: YOUR PRESENCE IS REQUIRED.</p>
+
+<button id="mission-btn" onclick="starkUnlock()">[ ACCEPT MISSION ]</button>
+
+<div id="secret-message">
+<h2 style="color: #ED1D24; font-size: 2.2rem; margin: 0;">ACCESS GRANTED!</h2>
+<p style="font-size: 1.2rem; font-family: 'Grandstander', sans-serif; margin-top: 15px;">
+Part of the journey is the end, right? But before that, I wanted to say that I love you 3000 and do whatever it takes, because we’re in the endgame now.
+</p>
+
+<div class="quote">
+"I love you more than Tony Stark loves his suits."<br>
+Happy Mother's Day!
+</div>
+</div>
+
+<div class="divider"></div>
+
+<h2 style="font-size: 1.8rem; text-decoration: underline;">THE SQUAD YOU ASSEMBLED:</h2>
+
+<div class="hero-row">
+<div class="hero-card"><img src="https://preview.redd.it/my-drawing-of-iron-man-v0-zemup6vdi5le1.png?auto=webp&s=44288b442c5160c355d9db14f8bf26d56ede13af"><span class="hero-label">Iron Man</span></div>
+<div class="hero-card"><img src="https://preview.redd.it/my-drawing-of-captain-america-v0-n6ntk5ab6xlg1.png?auto=webp&s=402bf9b7f25bc16e8e11bdf40ad35c053920c896"><span class="hero-label">Cap</span></div>
+<div class="hero-card"><img src="https://preview.redd.it/my-drawing-of-thor-v0-ntaf8dicwjze1.png?auto=webp&s=c3a5787565aa7999a9d905f9bf9aa9beb3873670"><span class="hero-label">Thor</span></div>
+<div class="hero-card"><img src="https://i.redd.it/xl5b2cycidkg1.png"><span class="hero-label">Spider-Man</span></div>
+<div class="hero-card"><img src="https://i.postimg.cc/tgRk192f/Screenshot-2026-05-09-at-22-38-21-(81)-How-To-Draw-Hawkeye-Step-by-Step-Art-Tutorial-You-Tube.png"><span class="hero-label">Hawkeye</span></div>
+<div class="hero-card"><img src="https://i.postimg.cc/VvkD3mbM/Screenshot-2026-05-09-at-22-35-25-(81)-How-To-Draw-Black-Widow-Step-By-Step-Tutorial-You-Tube.png"><span class="hero-label">Black Widow</span></div>
+<div class="hero-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXobJs45_yqWP8_-BhA76_KYDd9_AASJw8aA&s"><span class="hero-label">Hulk</span></div>
+<div class="hero-card"><img src="https://i.postimg.cc/1XNhLGF3/my-drawing-of-thanos-v0-lergd659bnu41-removebg-preview.png"><span class="hero-label">Thanos</span></div>
+</div>
+
+<div class="divider"></div>
+
+<div style="text-align: left; padding: 0 10px;">
+<p style="font-size: 1.8rem; margin-bottom: 5px;">DOSSIER: MAMMA</p>
+<p style="font-size: 1.1rem; margin-top: 0; font-family: 'Kalam', cursive;">
+Thanos wouldn’t even dare come close to you because you actually are INEVITABLE.
+</p>
+</div>
+
+<footer>
+CONFIDENTIAL // STARK INDUSTRIES // 2026
+</footer>
+</div>
+
+<script>
+function starkUnlock() {
+const scanner = document.getElementById('scanner-overlay');
+const btn = document.getElementById('mission-btn');
+const msg = document.getElementById('secret-message');
+scanner.style.display = 'block';
+setTimeout(() => {
+scanner.style.display = 'none';
+btn.style.display = 'none';
+msg.style.display = 'block';
+// Mobile smooth scroll
+msg.scrollIntoView({ behavior: 'smooth' });
+}, 1200);
+}
+</script>
+</body>
+</html>
